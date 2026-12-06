@@ -3,9 +3,11 @@ import SideNav from "./Navigation/SideNav";
 
 export default function AppLayout() {
     return (
-        <div>
+        <div className="min-h-dvh grid grid-cols-[225px_1fr] bg-primary">
             <SideNav />
-            <Outlet />
+            <div >
+                <Outlet />
+            </div>
         </div>
     )
 }
